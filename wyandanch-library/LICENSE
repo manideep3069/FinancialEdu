@@ -1,0 +1,39 @@
+This project uses a dual license:
+
+- CODE (components, styles, configuration, design): All Rights Reserved
+- CONTENT (everything in /content/): CC BY-NC-SA 4.0
+
+================================================================================
+CODE LICENSE — All Rights Reserved
+================================================================================
+
+Copyright (c) 2026 Nicholas Nemeth. All rights reserved.
+
+The source code, design, layout, stylesheets, components, and configuration
+of this project are proprietary. No part of the code may be reproduced,
+distributed, or used to create derivative works without the express written
+permission of the copyright holder.
+
+This includes but is not limited to: React components, CSS/styling, page
+layouts, visual design elements, animations, and site architecture.
+
+================================================================================
+CONTENT LICENSE — Creative Commons BY-NC-SA 4.0
+================================================================================
+
+All educational content in the /content/ directory is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+  - Attribution — You must give appropriate credit to Nicholas Nemeth and the
+    Wyandanch Library, provide a link to the license, and indicate if changes
+    were made.
+  - NonCommercial — You may not use the material for commercial purposes.
+  - ShareAlike — If you remix, transform, or build upon the material, you must
+    distribute your contributions under the same license.
+
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
